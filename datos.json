@@ -1,0 +1,54 @@
+{
+    "campers": {
+        "1023162567": {
+            "datos_personales": {
+                "nombre": "Juan David",
+                "apellidos": "Marin",
+                "telefono": "3000000000"
+            },
+            "rutas_asignadas": [
+                "Python Fullstack"
+            ],
+            "modulos_cursados": [
+                "Fundamentos",
+                "Programacion BDD"
+            ],
+            "notas_por_modulo": {
+                "Fundamentos": 4.5,
+                "Programacion BDD": 4.0
+            },
+            "estado_academico": [
+                {
+                    "estado": "Inscrito",
+                    "fecha": "2026-01-10"
+                },
+                {
+                    "estado": "Cursando",
+                    "fecha": "2026-02-01"
+                }
+            ]
+        },
+        "1023162568": {
+            "datos_personales": {
+                "nombre": "Sebastian Torres",
+                "apellidos": "Torres",
+                "telefono": "3203530699"
+            },
+            "rutas_asignadas": [
+                "Python"
+            ],
+            "modulos_cursados": [
+                "Fundamentos"
+            ],
+            "notas_por_modulo": {
+                "Fundamentos": 4.5
+            },
+            "estado_academico": [
+                {
+                    "estado": "Inscrito",
+                    "fecha": "2026-06-01"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "id_camper": "1023162568",
+    "datos_personales": {
+        "nombre": "Sebastian Torres",
+        "apellidos": "Torres",
+        "telefono": "3203530699"
+    },
+    "rutas_asignadas": [
+        "Python"
+    ],
+    "modulos_cursados": [
+        "Fundamentos"
+    ],
+    "notas_por_modulo": {
+        "Fundamentos": 4.5
+    },
+    "evolucion_estado_academico": [
+        {
+            "estado": "Inscrito",
+            "fecha": "2026-06-01"
+        }
+    ],
+    "promedio_final": 4.5
+}

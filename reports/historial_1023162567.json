@@ -1,0 +1,30 @@
+{
+    "id_camper": "1023162567",
+    "datos_personales": {
+        "nombre": "Juan David",
+        "apellidos": "Marin",
+        "telefono": "3000000000"
+    },
+    "rutas_asignadas": [
+        "Python Fullstack"
+    ],
+    "modulos_cursados": [
+        "Fundamentos",
+        "Programacion BDD"
+    ],
+    "notas_por_modulo": {
+        "Fundamentos": 4.5,
+        "Programacion BDD": 4.0
+    },
+    "evolucion_estado_academico": [
+        {
+            "estado": "Inscrito",
+            "fecha": "2026-01-10"
+        },
+        {
+            "estado": "Cursando",
+            "fecha": "2026-02-01"
+        }
+    ],
+    "promedio_final": 4.25
+}
